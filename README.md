@@ -13,12 +13,18 @@ Currently exploring Gentoo Linux, learning how Linux works under the hood and do
 
 ## Tech Stack
 
-[![My Skills](https://skillicons.dev/icons?i=linux,git,github,bash,python&perline=5)](https://skillicons.dev)
-
-[![My Skills](https://skillicons.dev/icons?i=c,cpp,rust&perline=5)](https://skillicons.dev)
-
-![Gentoo](https://cdn.simpleicons.org/gentoo/54487A)
-
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux" width="48" height="48" />
+  <img src="https://cdn.simpleicons.org/gentoo/54487A" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=git" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=github" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=bash" width="48" height="48" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=python" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=c" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=rust" width="48" height="48" />
+</p>
 ## Projects
 
 ### [gentoo-config](https://github.com/Pichi7905/gentoo-config)
