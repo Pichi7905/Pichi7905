@@ -1,16 +1,34 @@
-## Hi there 👋
+[README (1).md](https://github.com/user-attachments/files/36586138/README.1.md)
+# Pichi7905
 
-<!--
-**Pichi7905/Pichi7905** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Linux Enthusiast · Gentoo Linux · Technology**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+Interested in Linux, operating systems, system administration and technology.
+
+Currently exploring Gentoo Linux, learning how Linux works under the hood and documenting my progress.
+
+## Tech Stack
+
+[![My Skills](https://skillicons.dev/icons?i=linux,git,github,bash,python&perline=5)](https://skillicons.dev)
+
+[![My Skills](https://skillicons.dev/icons?i=c,cpp,rust&perline=5)](https://skillicons.dev)
+
+![Gentoo](https://cdn.simpleicons.org/gentoo/54487A)
+
+## Projects
+
+### [gentoo-config](https://github.com/Pichi7905/gentoo-config)
+
+My personal Gentoo Linux setup, documentation and configuration.
+
+## GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Pichi7905&show_icons=true&theme=github_dark&hide_border=true)
+
+---
+
+*Always learning. Always exploring.*
